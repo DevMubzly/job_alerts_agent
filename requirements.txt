@@ -1,0 +1,15 @@
+google-api-python-client
+google-auth-httplib2
+google-auth-oauthlib
+langchain
+langchain-groq
+langchain-chroma
+langchain-community
+groq
+python-telegram-bot
+chromadb
+sentence-transformers
+python-dotenv
+beautifulsoup4
+python-dotenv
+python-telegram-bot
